@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Smiley Face with Gravity</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="background"></div> <!-- Local Background GIF -->
+    
+    <h1>Interactive Smiley Face</h1>
+    <div id="canvasContainer">
+        <canvas id="smileyCanvas" width="600" height="600"></canvas>
+    </div>
+    <div id="controls">
+        <button id="rainbowBtn">Toggle Rainbow</button>
+        <button id="gravityBtn">Toggle Gravity</button>
+        <label for="sizeSlider">Face Size:</label>
+        <input type="range" id="sizeSlider" min="50" max="400" value="200">
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
